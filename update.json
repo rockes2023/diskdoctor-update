@@ -1,0 +1,14 @@
+{
+  "version": "1.0.1",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.1/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.1/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.1/DiskDoctor.exe"
+  ],
+  "sha256": "0578259551aa9fdca21e9a94b3e029802bffdcee1e96b408473d54b2a08f5cb8",
+  "size": 15562537,
+  "notes": "1.0.1\n- 修复：打包缺少 Crypto 曲线子模块，导致更新清单验签与卡密校验失败（1.0.0 必升）\n- 增强：本机 TLS 中间人代理环境下，报错上报自动重试，不再静默失败\n- 更新弹窗显示上次检查时间",
+  "mandatory": false,
+  "published": "2026-11-29 13:05:35",
+  "sig": "YtSxWOvmmdJPkghBrsLYwe014cpttvu0QjxajyQjWjmmEnZtRme962oAx1lXROAgTkEn0hOD_vkJOLEbHkYlCw"
+}
