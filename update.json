@@ -1,0 +1,14 @@
+{
+  "version": "1.0.6",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.6/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.6/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.6/DiskDoctor.exe"
+  ],
+  "sha256": "bd1a227007724c634dcf6505585a854268cbd5a70b95f33f88f812d9c6439b22",
+  "size": 23166230,
+  "notes": "仿参考图重做界面：大图标工具栏+左侧扫描控制+右侧实时状态/日志+底部分类饼图；默认进入可安全删除；删除一步确认；更新失败轻提示；激活即时生效；增加离线机器码/自检/绕过代理脚本与启动窗口实时日志；发行版附使用说明，源码仓保持私有并加公开仓白名单校验",
+  "mandatory": false,
+  "published": "2026-11-29 20:06:25",
+  "sig": "9kxvB692O0-YfPAlJpJrHkqOhYTaGBAnTfjB_BBPSzfpWR8i6oTGtcbCNbBymceIlKs9utSZEBaV4bTXJcEhDg"
+}
