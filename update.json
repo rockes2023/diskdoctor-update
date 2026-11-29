@@ -1,0 +1,14 @@
+{
+  "version": "1.0.8",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.8/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.8/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.8/DiskDoctor.exe"
+  ],
+  "sha256": "0c9736699d21ef59997a027f0770b3f2584c08bc320c8b79904f05437bdd4ee0",
+  "size": 23170584,
+  "notes": "修复启动后『显示服务已就绪却打不开』：启动前先处理 8765 端口占用——残留旧实例自动关闭，被其他程序占用则自动顺延端口并打印实际端口；扫描位置可直接勾选本机全部盘符（有多少列多少，无介质盘置灰不可选）；高对比配色重设计，正文对比度全部达 WCAG AA；删除所有『导出清单』按钮；心跳改为真实探测服务",
+  "mandatory": false,
+  "published": "2026-11-29 21:13:48",
+  "sig": "SrslP96crJbdK1LdmcDSGbmMXiuoyIvZ1oxhVSV-rC681DKm2_2k8SumCxrOeSt17DjP91RGmxNjcA9cAXf0AQ"
+}
