@@ -1,0 +1,14 @@
+{
+  "version": "1.0.3",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.3/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.3/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.3/DiskDoctor.exe"
+  ],
+  "sha256": "6bd57463b211451d89b6b507d062a4fee7e5da57cfbea2480384a66b287df03c",
+  "size": 15571916,
+  "notes": "1.0.3\n- 新增：在「膨胀排行 · 清理」里点容量数字，会就地展开「文件名称: 完整路径」，再点收起；点路径可复制\n- 修复：行内名称会被标签挤成 0 宽（只看得到容量和标签），现在标签自动换行、名称与路径始终可见\n- 修复：排行搜索框每输入一个字符就丢焦点（只能输进 1 个字），现在可正常连续输入，中文输入法不再被打断",
+  "mandatory": false,
+  "published": "2026-11-29 15:49:00",
+  "sig": "ThdeyrZvnMpgCTPnoUMJWhnnTENL7Xhv9STgwAHYL3-qHgGcWAgieu4Lvcag84ghhxiCUwJqND9S_8FC47I5Bg"
+}
