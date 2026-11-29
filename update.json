@@ -1,0 +1,14 @@
+{
+  "version": "1.0.7",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.7/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.7/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.7/DiskDoctor.exe"
+  ],
+  "sha256": "dffc899870f3046497d289b68bb9bbecd1b8779617945d3c8af7a77eb6d80006",
+  "size": 23167448,
+  "notes": "改为参考图的浅色简洁界面：蓝顶栏大图标+白面板+绿色标题+左侧控制/饼图+右侧状态日志；启动窗口实时日志与心跳；离线机器码/自检/绕过代理脚本；发行版附 USAGE.txt，公开仓白名单与源码私有强校验",
+  "mandatory": false,
+  "published": "2026-11-29 20:19:19",
+  "sig": "Nl_Gg1c3NrGBd2IRdaB7-c-pXJUxXCD3RHz0BF4jstkTkAkbAqzWtmmaIUOon7LQvH-Sa6bLhvS8eJRNn1BJBA"
+}
