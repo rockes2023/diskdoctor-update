@@ -1,0 +1,14 @@
+{
+  "version": "1.0.4",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.4/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.4/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.4/DiskDoctor.exe"
+  ],
+  "sha256": "f157b6e0f0f70ba0bbd8b8242c3d08cc635e86cd891bdf38fcb7f470b927864e",
+  "size": 15574113,
+  "notes": "1.0.4\n- 新增：硬盘盘符选择加已用/未用饼图（蓝=已用、灰=未用，悬停看精确数值），扫描后自动刷新且保留已勾选的盘\n- 修复：膨胀排行组内第一行与后续行错位——容量数字、判定标签、按钮改为固定列宽，所有行严格对齐\n- 改进：点条目的「建议迁移」标签即可带上该项进迁移弹窗，可选目标盘、目标子目录并二次确认\n- 改进：迁移不再要求输入 MIGRATE，勾选「我已关闭正在使用这些目录的程序」后点开始迁移即执行\n- 改进：增量分析增加与膨胀排行一致的判定图例，判定以当前扫描结果为准（含建议迁移标签可点）",
+  "mandatory": false,
+  "published": "2026-11-29 16:27:22",
+  "sig": "t91_OrZwACKAOsq9d06mNAaEl5FzdWwI-CODsPZeNFyRiO-yuQGxtbVXwWpbAOsWe95XbsgWeiHIm3TOpKR7AA"
+}
