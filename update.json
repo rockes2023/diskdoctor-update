@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.0/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.0/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.0/DiskDoctor.exe"
+  ],
+  "sha256": "ab642dc7d88a8981f49b4997ba50c90557a114ea8374f8ea7f6eb7157fd80c6c",
+  "size": 14281981,
+  "notes": "首个公开版本。\n- 多盘扫描（C/D/E）、膨胀排行按盘与文件夹分组、增量分析含新增时间\n- 删除/迁移全程走回收站，可还原、可清空\n- 就地提权：不重启服务即可补测系统还原点与受保护目录\n- 新增授权（7 天试用，到期只读）、自动更新（Gitee 主源 / GitHub 备用）、运行错误自动上报",
+  "mandatory": false,
+  "published": "2026-11-29 12:54:59",
+  "sig": "83PqiEWJFksxWL0PAFBHhuGj0JnnvrFA_9I6-_HyRKzfpxkjcBb-uhi-7zU7TMFAJxrWZB1eWwxflTzK_TQnAA"
+}
