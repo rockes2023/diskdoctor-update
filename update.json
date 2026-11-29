@@ -1,0 +1,14 @@
+{
+  "version": "1.0.9",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.9/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.9/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.9/DiskDoctor.exe"
+  ],
+  "sha256": "e4d31b8608c2fda7d091a4db6cd28d1c801dc61c6c5789747b12846df281887b",
+  "size": 23179997,
+  "notes": "修复「启动后网页一直打不开 / 一直等待请求」：① 默认按非代理模式运行——本进程清除代理环境变量，并把 127.0.0.1/localhost 自动加入系统代理例外（PAC 场景改用免代理方式打开浏览器）；② 浏览器用独立 profile + --no-proxy-server 启动，避免被已开着的浏览器进程的代理设置劫持；③ 绑定端口后先做三层真实自检（裸连接/绕代理/按系统代理），连不上自动换端口，绝不「假就绪」；④ 重复启动时直接复用已在运行的实例并只开页面；⑤ 无介质的盘符不再显示。",
+  "mandatory": false,
+  "published": "2026-11-29 21:37:11",
+  "sig": "zs66PC8GUQRAu8t4axqRQczXRiK_elqvPYz8hC8J-7UmV7PiYF3tZ_MtO60EfrEo0n-xMA5TnasSdkh1dVHtCQ"
+}
