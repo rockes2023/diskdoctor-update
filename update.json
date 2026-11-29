@@ -1,0 +1,14 @@
+{
+  "version": "1.0.5",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.5/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.5/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.5/DiskDoctor.exe"
+  ],
+  "sha256": "28b2cbbbd2935f4311f43a3d4e9c8e6dae420f754e052b626c04d09cd5b765f6",
+  "size": 23157326,
+  "notes": "新增微信分享二维码；磁盘容量改为已用/未用饼图并直接标出总计/已用/未用",
+  "mandatory": false,
+  "published": "2026-11-29 16:57:12",
+  "sig": "MkcOhOAoWfWBF-AxKyjmcLTF3Sni2AyUs7isgQ46uxPcHmTC5ZMZDndrGZzdABgVgAyFqH21WuVmSIt8JMvbAw"
+}
