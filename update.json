@@ -1,0 +1,14 @@
+{
+  "version": "1.0.12",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.12/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.12/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.12/DiskDoctor.exe"
+  ],
+  "sha256": "db7dcb56a4d653a527ce26937f62ffeede982243654d4da2ae47b912d2206842",
+  "size": 23194650,
+  "notes": "界面统一为浅色高对比：①补齐所有“深色专用”组件的浅色版（概览数字卡、底栏已选项数、清单容量数字、可展开路径、表格下钻明细、结果提示条、机器码/说明框、删除明细、弹窗标题栏、权限切换），全部实测对比度 ≥5:1，不再出现白字压白底或黑块夹在白底里；②增量分析的四个统计改成“总-分”结构：方案可清理单独放大并用绿色强调，其余三项安静排列，同一个卡片样式贯穿概览与增量分析；③把“全选可安全删除的新增项/全选增长的缓存-临时项”合并为一个“把可清理项加入清单”按钮；④顶栏盘符选择行与顶栏同色系，未选盘符的容量数字现在看得清。启动稳健性：⑤冷启动自检改为 4 秒×3 次重试，慢盘机器不再把自己误判成“端口绑定成功但连不上”；⑥即使所有自检都没过，也不再直接退出——先绑定端口降级运行，并提示直接用浏览器打开或运行 diagnose.bat。",
+  "mandatory": false,
+  "published": "2026-11-30 10:34:53",
+  "sig": "cKlL3nsiMwLkjITnwil4EcFp2kFFSZTCdqFXDQinJiZ0eQUceCVWOFtxf4lJ0K9RO83Zh6E3x4SD5lzxIOKOBw"
+}
