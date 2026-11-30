@@ -1,0 +1,14 @@
+{
+  "version": "1.0.19",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.19/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.19/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.19/DiskDoctor.exe"
+  ],
+  "sha256": "49917c35aece358b019afbd0cedbbef4f2135960835fa065b41b9c3bcf0ecafd",
+  "size": 23479863,
+  "notes": "健壮性根治：重写选择-按钮状态机——取消类型互斥与 6 处补丁，混选可删项与迁移项时两个按钮各自独立亮灭、按类型分流执行；切分类不再清空勾选；删除/迁移弹窗互相提示被保留的另一类；增量分析与单项操作不再污染全局清单。",
+  "mandatory": false,
+  "published": "2026-11-30 16:17:34",
+  "sig": "oIg28_48d75jhFYE2KjTtkC5fpCOlb3Cpgf1z2wdUzycYa0fHv2tpjuxgidNmbIK1SGeEjPe76xgvJE-sjtUAA"
+}
