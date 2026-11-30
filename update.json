@@ -1,0 +1,14 @@
+{
+  "version": "1.0.13",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.13/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.13/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.13/DiskDoctor.exe"
+  ],
+  "sha256": "ddf9c9fbafc361bd23c8689b7aca745dab5ffae77064daded56a907573948be5",
+  "size": 23484917,
+  "notes": "界面新增两个一级页签：①「激活卡密」——机器码一键复制、粘贴卡密即可激活，成功后立即生效不用重启；②「帮助」——内置离线说明书（3 步上手、四个分组怎么处理、打不开网页怎么自救），配新版浅色界面的可放大截图。下载二维码与检查更新收进「帮助」页的二级入口，顶栏改为品牌旁的版本号小标签，更清爽。底部「已选/开始删除」操作条只在清单类页面出现，不会再出现在激活、帮助页。重新打开页面时右侧状态卡显示「100% 上次扫描完成」并给出扫描时间，不再和左边清单矛盾。配套重写图文使用手册并发布在线版（配图全部换成新界面）。",
+  "mandatory": false,
+  "published": "2026-11-30 11:13:01",
+  "sig": "L9Mbni5p1wvNZMFeYGVwG3fVoaamjjFlh9GBcfVQ_H_Vw23l-dkTvHBzO9FY1rt35PJmP9l7Sf5gXmbL0C_oCA"
+}
