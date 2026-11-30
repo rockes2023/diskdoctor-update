@@ -1,0 +1,16 @@
+{
+  "version": "1.0.21",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.21/DiskDoctor-1.0.21.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.21/DiskDoctor-1.0.21.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.21/DiskDoctor-1.0.21.exe",
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.21/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.21/DiskDoctor.exe"
+  ],
+  "sha256": "5a7aa6e5cb465cab68555c403c7059878ffe607dfc072795081d8c4ba3869136",
+  "size": 23525130,
+  "notes": "v1.0.21：清空回收站改多线程并行删除（固态 24 / 机械 12 线程自动判别），6000 文件从 19.9s 降到 6.2s；回收站占用改后台清点，打开页签不再卡；清空回收站升级为一级页签（清理首页之后）；扫描去掉节点锁竞争，同口径 81.7s 降到 63.7s；安装包文件名带版本号。",
+  "mandatory": false,
+  "published": "2026-11-30 20:22:16",
+  "sig": "MOT6K0JT2WIUbxl2XCLnFEZFNpWzj1shI61bLCORxahD7O8rpFkEId2MvhYTVTQPpSD55iIKt9T6iTw6IXPqDQ"
+}
