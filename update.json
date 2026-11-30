@@ -1,0 +1,14 @@
+{
+  "version": "1.0.15",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.15/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.15/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.15/DiskDoctor.exe"
+  ],
+  "sha256": "3810f687d83d29f87e5d57d571ab7271f17720c0a2258209ee5aed251471a592",
+  "size": 23479947,
+  "notes": "界面微调：①取消「折叠纯容器」开关，纯容器固定折叠只列真正占空间的子项；②删除记录页按钮调整：还原选中移到标题栏（与查看回收站/清空回收站同层），表格上方改为全选/取消并增加取消按钮。手册同步更新。",
+  "mandatory": false,
+  "published": "2026-11-30 14:26:11",
+  "sig": "ktIkXE9-GxMAisGEdFnLq3oCIJtJFVtPQF59-Qn0L3MjWhAuFOvt52L8tTalawZUWB8xj2OF_joTbcy1oPYbAw"
+}
