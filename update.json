@@ -1,0 +1,14 @@
+{
+  "version": "1.0.14",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.14/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.14/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.14/DiskDoctor.exe"
+  ],
+  "sha256": "7fcf79b6c5211bdc8f7d52bea0f4c8bd152de188ea6f762113fd3485d18d2442",
+  "size": 23480843,
+  "notes": "界面简化：概览+系统隐藏合并为「系统情况」并收入增量分析（五个页签）；扫描位置收进「常规模式·一键清理」卡；底部新增「全部选择」与可勾选实时计数；内置帮助与在线手册同步更新。",
+  "mandatory": false,
+  "published": "2026-11-30 13:08:14",
+  "sig": "m4lYzq9bNnKeBcUUouRXV1zY4f0YmXJdtHNkG3LUAGJ01_KE550CwVvavajLi1TXnfUe7SGcbkaptLtJrxWWAQ"
+}
