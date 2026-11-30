@@ -1,0 +1,14 @@
+{
+  "version": "1.0.17",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.17/DiskDoctor.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.17/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.17/DiskDoctor.exe"
+  ],
+  "sha256": "2fa4f6dee79d4738e38af82d6c49c01c30eddf191690d824f1f3236b276c6b20",
+  "size": 23479828,
+  "notes": "恢复公开发行版：客户可在 Gitee/GitHub Releases 页匿名下载 DiskDoctor.exe 与使用说明，客户端自动更新改走发行版附件直链；二维码弹窗新增 exe 下载直链与下载/复制按钮；源码仍在私有仓，快照无源码。",
+  "mandatory": false,
+  "published": "2026-11-30 15:42:25",
+  "sig": "GMGN2TztPwzKZi32vqb4zpvkE-fZ7QVPBoIJsMWTAoqTFVATCUUTr5Yb7NQG7b3KG0OXnj0gXAzD2V736NfnAQ"
+}
