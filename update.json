@@ -1,0 +1,16 @@
+{
+  "version": "1.0.22",
+  "url": "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.22/DiskDoctor-1.0.22.exe",
+  "urls": [
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.22/DiskDoctor-1.0.22.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.22/DiskDoctor-1.0.22.exe",
+    "https://gitee.com/rockes2008/diskdoctor-update/releases/download/v1.0.22/DiskDoctor.exe",
+    "https://github.com/rockes2023/diskdoctor-update/releases/download/v1.0.22/DiskDoctor.exe"
+  ],
+  "sha256": "3f84a8ff30f18b622f6f940fd6b3b70b0f21718964abb8dc6053b4c0d84c2a55",
+  "size": 23554197,
+  "notes": "v1.0.22：扫描提速——目录级增量复用（第二次扫描跳过没变动过的目录，本机 C 盘 82s→3s），目录枚举改用 Windows 原生批量接口（整棵子树快 2~3 倍）；修复两个会算错数字的真 bug：≥200MB 的大文件被父目录重复计一次（本机 342 个大文件虚增 190GB），以及与上次扫描对比时把「没扫过的盘」「折叠的子树」当成新增（曾出现 512GB 硬盘报出 1.12TB 新增）；系统情况新增「杀毒软件与扫描提速」，一键把本程序加入 Defender 白名单（只加进程+安装目录，随时可撤）；清空回收站不再二次确认，完成后显示「清空完成」并一键关闭；差异表点整行即下钻。",
+  "mandatory": false,
+  "published": "2026-11-30 21:47:44",
+  "sig": "PD00Qr7osAw-ruhF-CXIT6mhSal_cADdKINkvJtTciT6wsbqJQq9_YJA-4oJuy0kGuQXgh6WzE7vSGKNBzhwCg"
+}
